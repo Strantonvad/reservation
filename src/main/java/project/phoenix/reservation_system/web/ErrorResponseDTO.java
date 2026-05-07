@@ -1,4 +1,4 @@
-package project.phoenix.reservation_system;
+package project.phoenix.reservation_system.web;
 
 import java.time.LocalDateTime;
 

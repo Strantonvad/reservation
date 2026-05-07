@@ -1,4 +1,4 @@
-package project.phoenix.reservation_system;
+package project.phoenix.reservation_system.reservations;
 
 import jakarta.validation.constraints.FutureOrPresent;
 import jakarta.validation.constraints.NotNull;

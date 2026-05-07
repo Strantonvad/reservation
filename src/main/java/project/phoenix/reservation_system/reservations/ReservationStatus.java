@@ -1,4 +1,4 @@
-package project.phoenix.reservation_system;
+package project.phoenix.reservation_system.reservations;
 
 public enum ReservationStatus {
     PENDING,
